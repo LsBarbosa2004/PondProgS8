@@ -1,0 +1,23 @@
+{
+  "data_path": "data/bot_detection_data.csv",
+  "target": "Bot Label",
+  "n_rows": 50000,
+  "n_features_numeric": 4,
+  "text_columns_used": [
+    "Tweet"
+  ],
+  "dropped_columns": [],
+  "best_estimator": "LogisticRegression",
+  "best_params": {
+    "clf__C": 0.1,
+    "clf__penalty": "l1"
+  },
+  "best_score_cv_avg_precision": 0.5007918097216375,
+  "metrics_train_like": {
+    "roc_auc": 0.5061209407730957,
+    "pr_auc": 0.5040777407333418,
+    "f1": 0.5111895419681763,
+    "precision": 0.5044165142612553,
+    "recall": 0.5181469342073707
+  }
+}

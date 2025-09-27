@@ -1,0 +1,32 @@
+{
+  "columns": {
+    "User ID": "int64",
+    "Username": "object",
+    "Tweet": "object",
+    "Retweet Count": "int64",
+    "Mention Count": "int64",
+    "Follower Count": "int64",
+    "Verified": "bool",
+    "Bot Label": "int64",
+    "Location": "object",
+    "Created At": "object",
+    "Hashtags": "object"
+  },
+  "null_pct": {
+    "User ID": 0.0,
+    "Username": 0.0,
+    "Tweet": 0.0,
+    "Retweet Count": 0.0,
+    "Mention Count": 0.0,
+    "Follower Count": 0.0,
+    "Verified": 0.0,
+    "Bot Label": 0.0,
+    "Location": 0.0,
+    "Created At": 0.0,
+    "Hashtags": 0.16682
+  },
+  "class_balance": {
+    "0": 24982,
+    "1": 25018
+  }
+}
